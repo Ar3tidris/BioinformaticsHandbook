@@ -574,3 +574,27 @@ R does not auto-save objects between sessions. Re-run the full script from the t
 
 ### Warning: "Partial NA coefficients"
 Usually caused by genes with zero variance. These are automatically excluded by `eBayes()` — not an error.
+
+
+
+## Common Data Types
+
+numeric - Numbers
+character - Text
+logical - TRUE or FALSE values
+factor - Categorical information
+data.frame - Data organized into rows and columns
+
+Example:
+
+number <- 10
+text <- "hello"
+logical_value <- TRUE
+
+We can use class() to check the data type of an object.
+
+Example:
+
+class(number)
+class(text)
+class(logical_value)

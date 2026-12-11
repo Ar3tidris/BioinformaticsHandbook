@@ -80,3 +80,11 @@ else
     echo "File not found"
 fi
 ```
+## More Archive Options
+```bash
+tar -czvf archive.tar.gz folder/    # Create a compressed archive
+zip -r archive.zip folder/          # Create a zip file
+unzip archive.zip                   # Extract a zip file
+```
+
+

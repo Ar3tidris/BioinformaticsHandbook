@@ -61,3 +61,8 @@ curl -O URL - Alternative download command
 top - Show running processes
 df -h - Show disk space
 du -sh folder/ - Show folder size
+
+
+## Viewing File Information
+ls -lh file.txt - Display file information and size in an easier-to-read format
+stat file.txt - Display detailed information about a file including its size and permissions

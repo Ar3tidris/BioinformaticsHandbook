@@ -73,3 +73,36 @@ For my first script in Mini Project 3, I created a stock solution calculator tha
 
 ### Descriptive Statistics
 For my second script, I created a program that reads a data file, asks the user which column they want to analyze and calculates descriptive statistics using the numerical values from that column.
+
+
+## Calculating Maximum, Minimum, and Median
+
+`max()` - Returns the largest value in a list.
+
+`min()` - Returns the smallest value in a list.
+
+`sort()` - Arranges values in a list from smallest to largest.
+
+Example:
+
+```python
+numbers = [10, 20, 30, 40, 50]
+
+maximum = max(numbers)
+minimum = min(numbers)
+
+numbers.sort()
+count = len(numbers)
+middle = count // 2
+
+if count % 2 == 0:
+    median = (numbers[middle - 1] + numbers[middle]) / 2
+else:
+    median = numbers[middle]
+
+print("Maximum:", maximum)
+print("Minimum:", minimum)
+print("Median:", median)
+```
+
+The median is the middle value in a sorted list. If there is an even number of values, the median is the average of the two middle values.

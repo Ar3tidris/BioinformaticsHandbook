@@ -1,3 +1,4 @@
+##Erica's Contribution:
 # R and Differential Gene Expression Analysis
 
 ## Overview
@@ -587,3 +588,43 @@ dim(object_name) - Show the number of rows and columns
 names(object_name) - Show the names of elements or columns
 
 Example: head(object_name, 10) - Show the first 10 rows
+## Assigning Values to Objects
+
+Use <- to assign information to an object.
+
+number <- 25
+name <- "sample1"
+
+The object can be used later:
+
+number + 5
+name
+
+Use descriptive object names:
+- sample_information
+- count_matrix
+- analysis_results
+
+Avoid unclear names such as x, data1, or thing.
+
+## Common Data Types
+
+numeric - Numbers
+character - Text
+logical - TRUE or FALSE values
+factor - Categorical information
+data.frame - Data organized into rows and columns
+
+Example:
+
+number <- 10
+text <- "hello"
+logical_value <- TRUE
+
+We can use class() to check the data type of an object.
+
+Example:
+
+class(number)
+class(text)
+class(logical_value)

@@ -63,6 +63,9 @@ df -h - Show disk space
 du -sh folder/ - Show folder size
 
 
+## Counting Words and Bytes
+wc -w file.txt - Count the number of words in a file
+wc -c file.txt - Count the number of bytes in a file
 ## Viewing File Information
 ls -lh file.txt - Display file information and size in an easier-to-read format
 stat file.txt - Display detailed information about a file including its size and permissions

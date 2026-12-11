@@ -61,3 +61,7 @@ curl -O URL - Alternative download command
 top - Show running processes
 df -h - Show disk space
 du -sh folder/ - Show folder size
+
+
+## Comparing Files
+diff file1.txt file2.txt - Compare two files and show the differences between them.

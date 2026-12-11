@@ -61,3 +61,8 @@ curl -O URL - Alternative download command
 top - Show running processes
 df -h - Show disk space
 du -sh folder/ - Show folder size
+
+
+## Counting Words and Bytes
+wc -w file.txt - Count the number of words in a file
+wc -c file.txt - Count the number of bytes in a file

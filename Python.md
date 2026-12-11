@@ -106,3 +106,67 @@ print("Median:", median)
 ```
 
 The median is the middle value in a sorted list. If there is an even number of values, the median is the average of the two middle values.
+## Calculating Variance and Standard Deviation
+
+Variance measures how spread out numerical values are from the average.
+
+`math.sqrt()` - Calculates the square root of a value.
+
+Example:
+
+```python
+import math
+
+numbers = [10, 20, 30, 40, 50]
+
+sum_values = sum(numbers)
+average_value = sum_values / len(numbers)
+
+variance_raw_prep = []
+
+for value in numbers:
+    variance_raw_prep.append((value - average_value) ** 2)
+
+variance_raw = sum(variance_raw_prep)
+variance = variance_raw / len(numbers)
+standard_deviation = math.sqrt(variance)
+
+print("Variance:", variance)
+print("Standard Deviation:", standard_deviation)
+```
+
+Standard deviation is calculated by taking the square root of the variance.
+## Handling Nonnumerical Values and NaN Values
+
+When parsing data files, some values may not be numerical. Error handling can be used to prevent these values from interrupting the program.
+
+`except ValueError` - Handles values that cannot be converted into numbers.
+
+`math.isnan()` - Checks whether a value is NaN.
+
+`pass` - Allows the program to continue without performing an operation.
+
+Example:
+
+```python
+import math
+
+numbers = []
+
+with open("data_file.txt", "r") as infile:
+    for line in infile:
+        num = line.split("\t")[0]
+
+        try:
+            value = float(num)
+
+            if not math.isnan(value):
+                numbers.append(value)
+
+        except ValueError:
+            pass
+
+print(numbers)
+```
+
+This allows only valid numerical values from the first column to be stored in the list for further calculations.

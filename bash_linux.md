@@ -63,6 +63,8 @@ df -h - Show disk space
 du -sh folder/ - Show folder size
 
 
+## Comparing Files
+diff file1.txt file2.txt - Compare two files and show the differences between them.
 ## Counting Words and Bytes
 wc -w file.txt - Count the number of words in a file
 wc -c file.txt - Count the number of bytes in a file

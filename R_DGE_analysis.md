@@ -574,3 +574,16 @@ R does not auto-save objects between sessions. Re-run the full script from the t
 
 ### Warning: "Partial NA coefficients"
 Usually caused by genes with zero variance. These are automatically excluded by `eBayes()` — not an error.
+
+
+## Checking Objects
+
+ls() - List objects in the environment
+class(object_name) - Show the object type
+str(object_name) - Show the structure of an object
+head(object_name) - Show the first six rows
+tail(object_name) - Show the last six rows
+dim(object_name) - Show the number of rows and columns
+names(object_name) - Show the names of elements or columns
+
+Example: head(object_name, 10) - Show the first 10 rows

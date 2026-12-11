@@ -136,3 +136,37 @@ print("Standard Deviation:", standard_deviation)
 ```
 
 Standard deviation is calculated by taking the square root of the variance.
+## Handling Nonnumerical Values and NaN Values
+
+When parsing data files, some values may not be numerical. Error handling can be used to prevent these values from interrupting the program.
+
+`except ValueError` - Handles values that cannot be converted into numbers.
+
+`math.isnan()` - Checks whether a value is NaN.
+
+`pass` - Allows the program to continue without performing an operation.
+
+Example:
+
+```python
+import math
+
+numbers = []
+
+with open("data_file.txt", "r") as infile:
+    for line in infile:
+        num = line.split("\t")[0]
+
+        try:
+            value = float(num)
+
+            if not math.isnan(value):
+                numbers.append(value)
+
+        except ValueError:
+            pass
+
+print(numbers)
+```
+
+This allows only valid numerical values from the first column to be stored in the list for further calculations.

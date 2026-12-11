@@ -72,6 +72,14 @@ wc -c file.txt - Count the number of bytes in a file
 ls -lh file.txt - Display file information and size in an easier-to-read format
 stat file.txt - Display detailed information about a file including its size and permissions
 
+## If / Else
+```bash
+if [ -f file.txt ]; then
+    echo "File exists"
+else
+    echo "File not found"
+fi
+```
 ## More Archive Options
 ```bash
 tar -czvf archive.tar.gz folder/    # Create a compressed archive

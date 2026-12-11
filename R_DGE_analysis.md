@@ -577,6 +577,24 @@ R does not auto-save objects between sessions. Re-run the full script from the t
 Usually caused by genes with zero variance. These are automatically excluded by `eBayes()` — not an error.
 
 
+## Assigning Values to Objects
+
+Use <- to assign information to an object.
+
+number <- 25
+name <- "sample1"
+
+The object can be used later:
+
+number + 5
+name
+
+Use descriptive object names:
+- sample_information
+- count_matrix
+- analysis_results
+
+Avoid unclear names such as x, data1, or thing.
 
 ## Common Data Types
 
